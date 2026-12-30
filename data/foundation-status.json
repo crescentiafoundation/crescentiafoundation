@@ -1,0 +1,60 @@
+{
+  "schema": "crescentia-foundation-status/1.0",
+  "organization": "Crescentia Foundation",
+  "entity_posture": "Single unified independent entity (100% internal)",
+  "motto": "Scaling the Intelligence Era at Full Velocity",
+  "snapshot_date": "2026-12-30",
+  "channels": {
+    "website": "https://crescentiafoundation.me",
+    "x": "https://x.com/crescentia_ai",
+    "x_handle": "@crescentia_ai",
+    "linkedin": "https://www.linkedin.com/in/crescentia-foundation-823947455/",
+    "huggingface": "https://huggingface.co/crescentiafoundation",
+    "github": "https://github.com/crescentiafoundation",
+    "email": "crescentiafoundation@protonmail.com",
+    "verify_url": "https://crescentiafoundation.me/connect.html"
+  },
+  "flagship_project": {
+    "name": "Ana",
+    "tagline": "AI Data Infrastructure",
+    "url": "https://anadata.dev",
+    "live_datasets": 64,
+    "modalities_covered": 12,
+    "modalities_total": 12,
+    "verified_rows": 668515,
+    "ed25519_attestations": 64
+  },
+  "roadmap": {
+    "total_phases": 4,
+    "total_steps": 15,
+    "current_phase": "01",
+    "current_step": "05",
+    "current_step_label": "Market Readiness",
+    "phases": [
+      {
+        "phase": "01",
+        "title": "Foundation & Digital Core",
+        "status": "CURRENT",
+        "highlight": "Step 05 Market Readiness"
+      },
+      {
+        "phase": "02",
+        "title": "Energy & Facility Pilot",
+        "status": "NEXT",
+        "highlight": "Solar & Vertical Hydroponic pilot"
+      },
+      {
+        "phase": "03",
+        "title": "Physical Infrastructure Scale",
+        "status": "EXPANSION",
+        "highlight": "Scaled facility & energy deployment"
+      },
+      {
+        "phase": "04",
+        "title": "Hedge Fund & Circular Economy",
+        "status": "LONG-TERM",
+        "highlight": "Capital & circular economy loop"
+      }
+    ]
+  }
+}

@@ -16,8 +16,8 @@ jobs:
   execute:
     # Fast allowlist guard (full validation also enforced inside Python)
     if: >-
-      github.event.issue.title == 'CMD:VERIFY_ED25519' ||
-      github.event.issue.title == 'CMD:SAMPLE_DATASET' ||
+      github.event.issue.title == 'CMD:VERIFY_CHANNELS' ||
+      github.event.issue.title == 'CMD:ROADMAP_STATUS' ||
       github.event.issue.title == 'CMD:ATTEST'
     runs-on: ubuntu-latest
 
@@ -69,6 +69,7 @@ jobs:
               '',
               `- Receipt / SHA-256 prefix: \`${process.env.EXEC_HASH}\``,
               '- Live profile README: https://github.com/crescentiafoundation',
+              '- Official channels: https://crescentiafoundation.me/connect.html',
               '',
               '_Closing automatically._'
             ].join('\n');
