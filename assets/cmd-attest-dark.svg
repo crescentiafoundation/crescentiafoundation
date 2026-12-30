@@ -1,0 +1,9 @@
+<svg width="390" height="68" viewBox="0 0 390 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="388.5" height="66.5" rx="14" fill="#110720" stroke="#D92B88" stroke-opacity="0.52" stroke-width="1.5"/>
+  <circle cx="28" cy="34" r="4.5" fill="#D92B88">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="31" fill="#FCF9F6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" font-weight="600" letter-spacing="0.9">▶  ATTEST LEDGER</text>
+  <text x="46" y="49" fill="#A794BA" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="11.5">Sign handle to chain</text>
+  <text x="364" y="39" text-anchor="end" fill="#E2B6A6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14">&#8599;</text>
+</svg>

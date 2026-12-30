@@ -1,0 +1,35 @@
+{
+  "organization": "Crescentia Foundation",
+  "project": "Ana — AI Data Infrastructure",
+  "public_url": "https://anadata.dev",
+  "catalog_url": "https://anadata.dev/catalog",
+  "status_url": "https://anadata.dev/status",
+  "snapshot_date": "2026-12-29",
+  "totals": {
+    "live_datasets": 64,
+    "modalities_covered": 12,
+    "modalities_total": 12,
+    "verified_rows": 668515,
+    "ed25519_attestations": 64
+  },
+  "assurance": {
+    "standard": "ANA-QAS 2.1 / 2.3",
+    "posture": "100% internal & independent",
+    "cli": "anadata-cli 1.5.0",
+    "mcp_server": "@anadatadev/mcp-server@1.3.0"
+  },
+  "modalities": [
+    { "name": "image", "count": 17, "note": "Curated visual & synthetic imagery collections" },
+    { "name": "tabular", "count": 11, "note": "Structured quantitative & analytical tables" },
+    { "name": "text", "count": 8, "note": "Cleaned reasoning, instruction & domain corpora" },
+    { "name": "agentic", "count": 6, "note": "Multi-step tool-use & decision traces" },
+    { "name": "code", "count": 5, "note": "Verified software engineering & algorithm sets" },
+    { "name": "audio", "count": 3, "note": "Annotated acoustic & speech collections" },
+    { "name": "video", "count": 3, "note": "Temporal visual sequences with metadata" },
+    { "name": "geospatial", "count": 3, "note": "Coordinate-indexed Earth & spatial records" },
+    { "name": "time_series", "count": 3, "note": "Regularly sampled sequential telemetry" },
+    { "name": "scientific", "count": 2, "note": "Structured research & domain benchmarks" },
+    { "name": "three_d", "count": 2, "note": "Geometry & spatial representation assets" },
+    { "name": "document", "count": 1, "note": "Layout-preserved document extraction set" }
+  ]
+}

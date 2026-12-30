@@ -1,0 +1,28 @@
+<svg width="1200" height="72" viewBox="0 0 1200 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hud-bg" x1="0" y1="0" x2="1200" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCF9F6"/>
+      <stop offset="100%" stop-color="#F4EBE5"/>
+    </linearGradient>
+    <linearGradient id="hud-wave" x1="920" y1="0" x2="1168" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6D1B7B" stop-opacity="0.28"/>
+      <stop offset="48%" stop-color="#E25C68" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#6D1B7B" stop-opacity="0.32"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="1198.5" height="70.5" rx="14" fill="url(#hud-bg)" stroke="#C99A9A" stroke-opacity="0.42" stroke-width="1.5"/>
+  <circle cx="34" cy="36" r="8" fill="#15803D" fill-opacity="0.18">
+    <animate attributeName="r" values="6;11;6" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.28;0.05;0.28" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="34" cy="36" r="4.2" fill="#15803D"/>
+  <text x="54" y="40.5" fill="#1C2331" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" font-weight="500" letter-spacing="1.4">ANADATA.DEV: OPERATIONAL  ·  EDGE READY  ·  64/64 Ed25519 VALID  ·  12/12 MODALITIES</text>
+  <line x1="872" y1="18" x2="872" y2="54" stroke="#C99A9A" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="892" y="40" fill="#6B655F" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" letter-spacing="1.2">HUD</text>
+  <path d="M936 36 Q950 20 964 36 T992 36 T1020 36 T1048 36 T1076 36 T1104 36 T1132 36 T1160 36"
+        stroke="url(#hud-wave)" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-dasharray="16 8">
+    <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="1.15s" repeatCount="indefinite"/>
+  </path>
+  <path d="M936 36 Q950 52 964 36 T992 36 T1020 36 T1048 36 T1076 36 T1104 36 T1132 36 T1160 36"
+        stroke="#6D1B7B" stroke-opacity="0.28" stroke-width="1" fill="none"/>
+</svg>

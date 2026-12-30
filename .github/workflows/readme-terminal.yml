@@ -1,0 +1,89 @@
+name: Interactive README Terminal (IssueOps)
+
+on:
+  issues:
+    types: [opened]
+
+concurrency:
+  group: readme-terminal
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  execute:
+    # Fast allowlist guard (full validation also enforced inside Python)
+    if: >-
+      github.event.issue.title == 'CMD:VERIFY_ED25519' ||
+      github.event.issue.title == 'CMD:SAMPLE_DATASET' ||
+      github.event.issue.title == 'CMD:ATTEST'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run hardened terminal command
+        id: run_cmd
+        env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+        run: python3 scripts/run_terminal_cmd.py
+
+      - name: Commit updated terminal SVGs and ledger
+        if: steps.run_cmd.outputs.executed == 'true'
+        env:
+          CMD_TOKEN: ${{ steps.run_cmd.outputs.cmd }}
+          REQ_HANDLE: ${{ steps.run_cmd.outputs.handle }}
+        run: |
+          git config user.name "crescentia-bot"
+          git config user.email "crescentiafoundation@protonmail.com"
+          git add assets/terminal-dark.svg assets/terminal-light.svg data/ledger.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(terminal): ${CMD_TOKEN} by @${REQ_HANDLE} [skip ci]"
+          git push origin main
+
+      - name: Comment result and close issue
+        if: steps.run_cmd.outputs.executed == 'true'
+        uses: actions/github-script@v7
+        env:
+          CMD_TOKEN: ${{ steps.run_cmd.outputs.cmd }}
+          REQ_HANDLE: ${{ steps.run_cmd.outputs.handle }}
+          EXEC_HASH: ${{ steps.run_cmd.outputs.hash }}
+        with:
+          script: |
+            const body = [
+              `Executed \`${process.env.CMD_TOKEN}\` for @${process.env.REQ_HANDLE}.`,
+              '',
+              `- Receipt / SHA-256 prefix: \`${process.env.EXEC_HASH}\``,
+              '- Live profile README: https://github.com/crescentiafoundation',
+              '',
+              '_Closing automatically._'
+            ].join('\n');
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body,
+            });
+
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'completed',
+            });

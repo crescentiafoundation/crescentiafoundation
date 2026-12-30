@@ -1,0 +1,24 @@
+<svg width="1200" height="252" viewBox="0 0 1200 252" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tbg-dark" x1="0" y1="0" x2="1200" y2="252" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E061A"/>
+      <stop offset="100%" stop-color="#150926"/>
+    </linearGradient>
+    <clipPath id="tclip-dark"><rect width="1200" height="252" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#tclip-dark)">
+    <rect width="1200" height="252" fill="url(#tbg-dark)"/>
+    <rect width="1200" height="42" fill="#170B2A"/>
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#E2B6A6" stroke-opacity="0.22" stroke-width="1"/>
+    <circle cx="28" cy="21" r="5" fill="#F27B6E" fill-opacity="0.88"/>
+    <circle cx="48" cy="21" r="5" fill="#E2B6A6" fill-opacity="0.72"/>
+    <circle cx="68" cy="21" r="5" fill="#4ADE80" fill-opacity="0.78"/>
+    <text x="94" y="25.5" fill="#A794BA" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" letter-spacing="1.2">ana@crescentia-node:~$  INTERACTIVE ISSUEOPS TERMINAL</text>
+    <text x="1168" y="25.5" text-anchor="end" fill="#E2B6A6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" letter-spacing="1.1">LAST EXEC: GENESIS:INIT  ·  BY @crescentiafoundation  ·  2026-12-30 00:00:00 UTC</text>
+    <text x="34" y="84" fill="#E2B6A6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" xml:space="preserve">$ ana-node status --verify-chain</text><text x="34" y="108" fill="#4ADE80" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" xml:space="preserve">[OK] SHA-256 ledger intact · height=1 · root=6965b7f43fcdb43d...</text><text x="34" y="132" fill="#FCF9F6" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" xml:space="preserve">[CATALOG] 64 live datasets · 12/12 modalities · 668,515 rows</text><text x="34" y="156" fill="#F27B6E" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13" xml:space="preserve">[READY] Click any button above to execute live via GitHub Actions IssueOps.</text>
+    <rect x="34" y="169" width="8" height="14" rx="1.5" fill="#F27B6E">
+      <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0.75" y="0.75" width="1198.5" height="250.5" rx="15.25" stroke="#E2B6A6" stroke-opacity="0.28" stroke-width="1.5"/>
+  </g>
+</svg>

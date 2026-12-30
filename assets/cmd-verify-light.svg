@@ -1,0 +1,9 @@
+<svg width="390" height="68" viewBox="0 0 390 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="388.5" height="66.5" rx="14" fill="#FCF9F6" stroke="#15803D" stroke-opacity="0.58" stroke-width="1.5"/>
+  <circle cx="28" cy="34" r="4.5" fill="#15803D">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="31" fill="#1C2331" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="13.5" font-weight="600" letter-spacing="0.9">▶  VERIFY Ed25519</text>
+  <text x="46" y="49" fill="#6B655F" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="11.5">Check SHA-256 &amp; chain</text>
+  <text x="364" y="39" text-anchor="end" fill="#7D3C68" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14">&#8599;</text>
+</svg>

@@ -1,0 +1,16 @@
+{
+  "schema": "crescentia-readme-ledger/1.0",
+  "anchor_prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "height": 1,
+  "root_hash": "6965b7f43fcdb43dcd65a0084575437eb30b09b6d8cdbe4fb19921e0ef1953cc",
+  "entries": [
+    {
+      "seq": 1,
+      "handle": "crescentiafoundation",
+      "cmd": "GENESIS:INIT",
+      "ts": "2026-12-30 00:00:00 UTC",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "hash": "6965b7f43fcdb43dcd65a0084575437eb30b09b6d8cdbe4fb19921e0ef1953cc"
+    }
+  ]
+}

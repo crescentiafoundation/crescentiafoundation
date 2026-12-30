@@ -1,0 +1,19 @@
+<svg width="390" height="164" viewBox="0 0 390 164" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-rm-dark" x1="0" y1="0" x2="390" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#110720"/>
+      <stop offset="100%" stop-color="#1B0C31"/>
+    </linearGradient>
+    <radialGradient id="gl-rm-dark" cx="86%" cy="54%" r="48%">
+      <stop offset="0%" stop-color="#D92B88" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#110720" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="388.5" height="162.5" rx="16" fill="url(#bg-rm-dark)" stroke="#E2B6A6" stroke-opacity="0.26" stroke-width="1.5"/>
+  <rect x="1" y="1" width="388" height="162" rx="15.5" fill="url(#gl-rm-dark)"/>
+  <text x="26" y="34" fill="#A794BA" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">ARCHITECTURE</text>
+  <text x="26" y="96" fill="#FCF9F6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="40" font-weight="600" letter-spacing="-0.03em">15 Steps</text>
+  <text x="26" y="124" fill="#E2B6A6" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,sans-serif" font-size="13.5" font-weight="400">Digital to Circular</text>
+  <text x="26" y="146" fill="#A794BA" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10" letter-spacing="1.1">4 PHASES · ROADMAP ↗</text>
+  <path d="M270 112 C292 112, 294 64, 316 64 C338 64, 336 96, 358 96" stroke="#E2B6A6" stroke-opacity="0.34" stroke-width="2" fill="none"/><path d="M270 112 C292 112, 294 64, 316 64 C338 64, 336 96, 358 96" stroke="#F27B6E" stroke-width="2.2" fill="none" stroke-dasharray="18 70" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="88" to="0" dur="2.6s" repeatCount="indefinite"/></path><circle cx="270" cy="112" r="4.5" fill="#4ADE80"/><circle cx="300" cy="82" r="3.8" fill="#F27B6E"/><circle cx="330" cy="76" r="3.8" fill="#D89D9D"/><circle cx="358" cy="96" r="4.5" fill="#6E44FF"/>
+</svg>
