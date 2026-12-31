@@ -10,7 +10,7 @@ Produces 24 animated vector SVGs in ../assets/ (zero external dependencies):
   - tile-roadmap-{dark,light}.svg   (390x164  Row 1 Bento: 15-Step Roadmap)
   - tile-ana-{dark,light}.svg       (390x164  Row 1 Bento: Flagship Project Ana)
   - tile-hub-{dark,light}.svg       (390x164  Row 2 Bento: Official Web Hub)
-  - tile-x-{dark,light}.svg         (390x164  Row 2 Bento: X @crescentia_ai)
+  - tile-x-{dark,light}.svg         (390x164  Row 2 Bento: X @crescentia_ofcl)
   - tile-social-{dark,light}.svg    (390x164  Row 2 Bento: LinkedIn & Hugging Face)
   - cmd-verify-{dark,light}.svg     (390x68   IssueOps: VERIFY CHANNELS)
   - cmd-roadmap-{dark,light}.svg    (390x68   IssueOps: ROADMAP STATUS)
@@ -808,7 +808,7 @@ def build_tiles(theme: str) -> dict[str, str]:
         f"</circle>"
     )
     out[f"tile-x-{theme}.svg"] = _bento_shell(
-        uid_x, p, "SOCIAL CHANNEL", "X", "@crescentia_ai",
+        uid_x, p, "SOCIAL CHANNEL", "X", "@crescentia_ofcl",
         "VERIFIED ACTIVE", x_motif
     )
 

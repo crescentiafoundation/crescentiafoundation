@@ -26,14 +26,14 @@
 
 <p align="center">
   <a href="https://crescentiafoundation.me"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-hub-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/tile-hub-light.svg"><img src="./assets/tile-hub-light.svg" width="32.5%" alt="Crescentia Foundation Official Hub — crescentiafoundation.me"></picture></a>
-  <a href="https://x.com/crescentia_ai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/tile-x-light.svg"><img src="./assets/tile-x-light.svg" width="32.5%" alt="Official X Channel — @crescentia_ai"></picture></a>
+  <a href="https://x.com/crescentia_ofcl"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/tile-x-light.svg"><img src="./assets/tile-x-light.svg" width="32.5%" alt="Official X Channel — @crescentia_ofcl"></picture></a>
   <a href="https://crescentiafoundation.me/connect.html"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tile-social-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/tile-social-light.svg"><img src="./assets/tile-social-light.svg" width="32.5%" alt="Official Channels Directory — LinkedIn and Hugging Face"></picture></a>
 </p>
 
 <p align="center">
   <a href="https://crescentiafoundation.me">Official Hub</a> &nbsp;·&nbsp;
   <a href="https://anadata.dev">Ana</a> &nbsp;·&nbsp;
-  <a href="https://x.com/crescentia_ai">X (@crescentia_ai)</a> &nbsp;·&nbsp;
+  <a href="https://x.com/crescentia_ofcl">X (@crescentia_ofcl)</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/crescentia-foundation-823947455/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/crescentiafoundation">Hugging Face</a> &nbsp;·&nbsp;
   <a href="mailto:crescentiafoundation@protonmail.com">Email</a> &nbsp;·&nbsp;
